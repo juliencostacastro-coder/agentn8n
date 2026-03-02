@@ -1,0 +1,5 @@
+{
+  "name": "Assistant IA n8n",
+  "description": "Une interface de chat minimaliste connectée à un webhook n8n.",
+  "requestFramePermissions": []
+}
